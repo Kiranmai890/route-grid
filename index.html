@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Wayfinder · Find the shortest route</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <b>Wayfinder</b
+      ><a href="https://github.com/Kiranmai890/route-grid">View source ↗</a>
+    </header>
+    <main>
+      <div class="intro">
+        <h1>Find the shortest route</h1>
+        <p>
+          Build a maze and compare how far two search algorithms explore before
+          they reach the goal.
+        </p>
+      </div>
+      <div class="layout">
+        <aside>
+          <h2>Inputs</h2>
+          <label
+            >Show search<select id="mode">
+              <option>A*</option>
+              <option>Dijkstra</option>
+            </select></label
+          ><button id="clear">Clear walls</button
+          ><button id="block">Block exit</button>
+          <p>Select a tile to toggle a wall. A and B are fixed.</p>
+          <button id="reset">Reset example</button>
+        </aside>
+        <article id="result" aria-live="polite">
+          <noscript>Enable JavaScript to run this example.</noscript>
+        </article>
+      </div>
+      <details>
+        <summary>Method and assumptions</summary>
+        <p>
+          Each move costs one. A* uses Manhattan distance and breaks ties toward
+          the goal. Dijkstra uses distance travelled alone. A simple frontier
+          scan keeps the implementation readable on small grids. Both count
+          settled cells including the start and, when reachable, the goal.
+        </p>
+      </details>
+    </main>
+    <footer>
+      Runs locally in your browser<a
+        href="https://github.com/Kiranmai890/route-grid/blob/main/test.js"
+        >Tests ↗</a
+      >
+    </footer>
+    <script src="model.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

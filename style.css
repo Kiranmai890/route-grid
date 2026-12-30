@@ -1,0 +1,296 @@
+:root {
+  --ink: #065972;
+  --wash: #b8e6f2;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f4f5f5;
+  color: #15212b;
+  font:
+    15px/1.5 system-ui,
+    sans-serif;
+}
+main,
+header,
+footer {
+  width: min(1140px, 92%);
+  margin: auto;
+}
+header,
+footer,
+.line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+header,
+footer {
+  padding: 22px 0;
+}
+header {
+  border-bottom: 1px solid #d5dbe0;
+}
+header b {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 21px;
+  letter-spacing: -0.8px;
+}
+header b:before {
+  content: "";
+  width: 32px;
+  height: 32px;
+  background: repeating-linear-gradient(
+    120deg,
+    var(--ink) 0 5px,
+    transparent 5px 8px
+  );
+  border-radius: 50%;
+}
+a {
+  color: var(--ink);
+  font-weight: 650;
+}
+h1 {
+  font-size: clamp(32px, 4.5vw, 55px);
+  font-weight: 650;
+  line-height: 1.06;
+  letter-spacing: -0.05em;
+  margin: 12px 0;
+}
+h2 {
+  font-size: 19px;
+  letter-spacing: -0.45px;
+  margin: 0 0 16px;
+}
+p,
+footer,
+small {
+  color: #53616b;
+}
+p {
+  max-width: 75ch;
+  margin: 8px 0 18px;
+}
+.intro {
+  margin: 34px 0 26px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 20px;
+}
+aside,
+article,
+details {
+  background: white;
+  border: 1px solid #dce2e5;
+  padding: 24px;
+  border-radius: 18px;
+  min-width: 0;
+}
+aside,
+article {
+  box-shadow: 0 4px 12px #17263505;
+}
+.hero {
+  background: var(--ink);
+  color: white;
+  border-radius: 13px;
+  padding: 23px;
+  margin-bottom: 22px;
+}
+.hero strong {
+  display: block;
+  font-size: clamp(26px, 4vw, 42px);
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  margin: 7px 0;
+  overflow-wrap: anywhere;
+}
+.hero span {
+  font-size: 14px;
+  color: #ffffffdc;
+}
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+input,
+textarea,
+select,
+button {
+  font: inherit;
+  border: 1px solid #cad3da;
+  border-radius: 9px;
+  background: white;
+  color: inherit;
+  padding: 10px;
+  max-width: 100%;
+}
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  accent-color: var(--ink);
+}
+input[type="range"] {
+  padding: 0;
+}
+textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+button,
+summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover,
+button[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--wash);
+  color: var(--ink);
+}
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #e79425;
+}
+button {
+  font-size: 13px;
+}
+aside button {
+  margin: 0 3px 6px 0;
+}
+output {
+  float: right;
+  color: var(--ink);
+}
+.line {
+  margin: 10px 0;
+  font-variant-numeric: tabular-nums;
+}
+.track {
+  height: 13px;
+  background: #ebeff2;
+  border-radius: 5px;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+.fill {
+  height: 100%;
+  background: var(--ink);
+}
+.chip {
+  background: var(--wash);
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  display: inline-block;
+  margin: 2px;
+}
+details {
+  padding: 16px 22px;
+  margin-top: 20px;
+}
+details p {
+  max-width: 90ch;
+}
+footer {
+  font-size: 13px;
+}
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+#reset {
+  margin-top: 18px;
+  width: 100%;
+  padding: 11px;
+}
+.row {
+  display: grid;
+  grid-template-columns: 1fr 70px 70px;
+  gap: 6px;
+  align-items: center;
+  margin: 9px 0;
+}
+.row input {
+  padding: 6px;
+  margin: 0;
+}
+.row label {
+  margin: 0;
+}
+.bad {
+  color: #a02728;
+}
+.grid {
+  display: grid;
+  gap: 2px;
+  margin: 10px 0;
+}
+.grid button {
+  aspect-ratio: 1;
+  padding: 0;
+  border-radius: 4px;
+  border: 0;
+  background: #e9edf2;
+}
+.grid .seen {
+  background: var(--wash);
+}
+.grid .wall {
+  background: #303b49;
+}
+.grid .route {
+  background: var(--ink);
+  color: white;
+}
+.grid .end {
+  background: #ffbf49;
+  color: #162331;
+}
+article {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 820px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  aside,
+  article {
+    padding: 16px;
+  }
+  .intro {
+    margin: 20px 0;
+  }
+  header b {
+    font-size: 18px;
+  }
+  header,
+  footer {
+    font-size: 12px;
+  }
+  header {
+    padding: 15px 0;
+  }
+  .hero {
+    padding: 16px;
+  }
+  .row {
+    font-size: 13px;
+  }
+}
